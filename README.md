@@ -218,7 +218,6 @@ python run_eval.py --task classification --providers groq --judge groq:llama-3.3
 │ v1_basic   │ groq     │ 1.000    │ 1.000     │ 1.000  │ 1.000 │ 0.900                 │ 0.950     │
 │ v2_fewshot │ groq     │ 0.833    │ 0.889     │ 0.833  │ 0.822 │ 0.800                 │ 0.811     │
 └────────────┴──────────┴──────────┴───────────┴────────┴───────┴───────────────────────┴───────────┘
-Saved results to /Users/juanestebanrozourbina/Desktop/projects/prompt-eval/results/run_classification_20260705T234558Z.json
 ```
 
 `v1_basic` wins here: perfect accuracy on the labeled items, and the judge also rated its labels on the two ambiguous (`expected: null`) items higher than `v2_fewshot`'s.
@@ -237,7 +236,6 @@ python run_eval.py --task json_extraction --providers groq --judge groq:llama-3.
 │ v1_basic  │ groq     │ 1.000      │ 1.000       │ 1.000            │ 1.000     │
 │ v2_schema │ groq     │ 1.000      │ 1.000       │ 1.000            │ 1.000     │
 └───────────┴──────────┴────────────┴─────────────┴──────────────────┴───────────┘
-Saved results to /Users/juanestebanrozourbina/Desktop/projects/prompt-eval/results/run_json_extraction_20260705T234629Z.json
 ```
 
 Both variants tie perfectly on this small, unambiguous sample dataset — a good sign to add harder/noisier extraction examples if you want the two prompts to differentiate.
@@ -256,7 +254,6 @@ python run_eval.py --task summarization --providers groq --judge groq:llama-3.3-
 │ v2_concise │ groq     │ 0.591   │ 0.951        │ 1.000                    │ 0.885     │
 │ v1_basic   │ groq     │ 0.579   │ 0.950        │ 0.960                    │ 0.862     │
 └────────────┴──────────┴─────────┴──────────────┴──────────────────────────┴───────────┘
-Saved results to /Users/juanestebanrozourbina/Desktop/projects/prompt-eval/results/run_summarization_20260705T234735Z.json
 ```
 
 > First run only: `bert-score` downloads its underlying model (`roberta-large`, ~1.4 GB) from the Hugging Face Hub the first time it's used, which prints some one-off `transformers`/`huggingface_hub` loading logs before the table. Subsequent runs are cached and quiet.
