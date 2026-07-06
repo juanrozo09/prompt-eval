@@ -1,0 +1,32 @@
+[
+  {
+    "id": "ext-001",
+    "input": "Hi, this is Maria Gonzalez. I'm writing about order #A4471 for $89.99 that I placed last week. My email is maria.g@example.com in case you need to follow up.",
+    "expected": "{\"name\": \"Maria Gonzalez\", \"email\": \"maria.g@example.com\", \"order_id\": \"A4471\", \"amount\": 89.99}"
+  },
+  {
+    "id": "ext-002",
+    "input": "Contact: james.p.wu@company.org. Order B-1092 came to a total of $145.50. Name on the account is James Wu.",
+    "expected": "{\"name\": \"James Wu\", \"email\": \"james.p.wu@company.org\", \"order_id\": \"B-1092\", \"amount\": 145.50}"
+  },
+  {
+    "id": "ext-003",
+    "input": "This is Priya Shah reaching out about order ORD-7723. The charge was $32.00 and my email on file is priya.shah99@mail.com.",
+    "expected": "{\"name\": \"Priya Shah\", \"email\": \"priya.shah99@mail.com\", \"order_id\": \"ORD-7723\", \"amount\": 32.00}"
+  },
+  {
+    "id": "ext-004",
+    "input": "Hello, Tom Becker here. Order number C-330 totaling $210.75, you can reach me at tbecker@example.net.",
+    "expected": "{\"name\": \"Tom Becker\", \"email\": \"tbecker@example.net\", \"order_id\": \"C-330\", \"amount\": 210.75}"
+  },
+  {
+    "id": "ext-005",
+    "input": "My name's Elena Petrova, email elena.p@sample.io, and I need help with order EP-556 which was billed at $58.20.",
+    "expected": "{\"name\": \"Elena Petrova\", \"email\": \"elena.p@sample.io\", \"order_id\": \"EP-556\", \"amount\": 58.20}"
+  },
+  {
+    "id": "ext-006",
+    "input": "Order # is Q9981, charged $12.49. This is David Kim, reachable at d.kim@workmail.com.",
+    "expected": "{\"name\": \"David Kim\", \"email\": \"d.kim@workmail.com\", \"order_id\": \"Q9981\", \"amount\": 12.49}"
+  }
+]

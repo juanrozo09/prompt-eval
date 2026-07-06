@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cls-001",
+    "input": "The new update completely fixed the crashing issue, everything runs smoothly now.",
+    "expected": "positive"
+  },
+  {
+    "id": "cls-002",
+    "input": "I waited three weeks for a response and never got one. Absolutely unacceptable.",
+    "expected": "negative"
+  },
+  {
+    "id": "cls-003",
+    "input": "The package arrived on Tuesday as scheduled.",
+    "expected": "neutral"
+  },
+  {
+    "id": "cls-004",
+    "input": "Support was friendly but couldn't actually solve my problem after two calls.",
+    "expected": "negative"
+  },
+  {
+    "id": "cls-005",
+    "input": "Best purchase I've made all year, works exactly as advertised.",
+    "expected": "positive"
+  },
+  {
+    "id": "cls-006",
+    "input": "The manual lists the dimensions as 12x8x3 inches.",
+    "expected": "neutral"
+  },
+  {
+    "id": "cls-007",
+    "input": "Honestly not sure how I feel about it yet, it's fine I guess, does the job but nothing special and the price is a bit steep for what you get.",
+    "expected": null
+  },
+  {
+    "id": "cls-008",
+    "input": "It's okay. Some days it works great, other days it lags for no reason. Hard to rate.",
+    "expected": null
+  }
+]

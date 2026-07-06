@@ -1,0 +1,27 @@
+[
+  {
+    "id": "sum-001",
+    "input": "The city council voted 5-2 on Tuesday to approve funding for a new public transit line connecting the downtown core to the eastern suburbs. Construction is expected to begin in early spring and take approximately eighteen months to complete. Supporters say the line will reduce commute times for thousands of residents, while opponents raised concerns about the project's cost and disruption to local businesses during construction.",
+    "expected": "The city council approved funding for a new transit line linking downtown to the eastern suburbs, with construction starting in spring and lasting about eighteen months."
+  },
+  {
+    "id": "sum-002",
+    "input": "Researchers at a university lab announced they had developed a new battery material that charges twice as fast as current lithium-ion batteries while maintaining similar energy density. The material, a modified graphite composite, was tested in small-scale prototypes over the past year. The team cautions that mass production is still several years away and further safety testing is required before commercial use.",
+    "expected": "Researchers developed a new battery material that charges twice as fast as current lithium-ion batteries, though commercial production is still years away pending further testing."
+  },
+  {
+    "id": "sum-003",
+    "input": "A local bakery that has operated in the same downtown storefront for thirty years announced it will close permanently at the end of the month. The owner cited rising rent and declining foot traffic as the main reasons. Longtime customers have started an online petition asking the landlord to reconsider the rent increase, but the bakery owner says the decision to close is final regardless of the outcome.",
+    "expected": "A thirty-year-old downtown bakery will close permanently at month's end due to rising rent and declining foot traffic, and the owner says the closure decision is final."
+  },
+  {
+    "id": "sum-004",
+    "input": "The company reported quarterly revenue of $4.2 billion, up 12% from the same period last year, driven largely by strong demand in its cloud computing division. Net income, however, fell slightly due to increased spending on data center infrastructure and a one-time legal settlement. Executives said they remain confident in the company's long-term growth strategy and plan to continue investing heavily in AI infrastructure through the next fiscal year.",
+    "expected": "The company's quarterly revenue rose 12% to $4.2 billion on strong cloud demand, though net income dipped due to infrastructure spending and a legal settlement."
+  },
+  {
+    "id": "sum-005",
+    "input": "Weather officials issued a coastal flood advisory for the region, warning residents in low-lying areas to prepare for tidal surges expected during Thursday's high tide, driven by a combination of a full moon and strong onshore winds. Emergency services recommended residents move vehicles to higher ground and avoid unnecessary travel along the coastal highway during the advisory period, which is set to last through Friday morning.",
+    "expected": null
+  }
+]
