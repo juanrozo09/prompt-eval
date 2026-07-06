@@ -1,0 +1,5 @@
+Classify the sentiment of the following text as exactly one of: positive, negative, neutral.
+Respond with only the single label word in lowercase, nothing else.
+
+Text: {input}
+Label:

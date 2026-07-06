@@ -1,0 +1,6 @@
+Write a single-sentence summary of the text below, using no more than 25 words.
+Do not add any information, opinion, or claim that is not explicitly stated in the text.
+
+Text: {input}
+
+Summary (max 25 words):

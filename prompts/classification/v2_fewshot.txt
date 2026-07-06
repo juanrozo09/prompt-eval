@@ -1,0 +1,16 @@
+Classify the sentiment of the text as exactly one of: positive, negative, neutral.
+Respond with only the single label word in lowercase, nothing else.
+
+Examples:
+Text: The product broke after one use, total waste of money.
+Label: negative
+
+Text: Works fine, does what it says on the box.
+Label: neutral
+
+Text: This exceeded every expectation I had, fantastic quality.
+Label: positive
+
+Now classify this text:
+Text: {input}
+Label:

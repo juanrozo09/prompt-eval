@@ -1,0 +1,12 @@
+Extract structured data from the text below and return ONLY valid JSON matching this exact schema, no markdown fences, no explanation, no extra keys:
+
+{{
+  "name": "<string, full name of the customer>",
+  "email": "<string, email address>",
+  "order_id": "<string, order identifier as written>",
+  "amount": <number, charge amount with no currency symbol>
+}}
+
+Text: {input}
+
+JSON:

@@ -1,0 +1,13 @@
+langchain
+langchain-anthropic
+langchain-openai
+langchain-groq
+langchain-google-genai
+langchain-ollama
+python-dotenv
+rich
+scikit-learn
+rouge-score
+bert-score
+jsonschema
+pydantic

@@ -1,0 +1,6 @@
+Extract the following fields from the text below: name, email, order_id, amount.
+Return ONLY valid JSON with exactly these four keys, no markdown fences, no explanation.
+
+Text: {input}
+
+JSON:
