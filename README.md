@@ -175,30 +175,30 @@ All outputs below are real runs against the sample data in this repo (Groq as bo
 ### 1. Dry run — inspect raw model outputs before scoring
 
 ```bash
-python run_eval.py --task classification --providers groq --dry-run
+uv run python run_eval.py --task classification --providers groq --dry-run
 ```
 
 ```
-                   Dry run: classification
+                   Dry run: classification                    
 ┏━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━┓
 ┃ Variant    ┃ Provider ┃ ID      ┃ Latency (s) ┃ Raw Output ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━┩
-│ v1_basic   │ groq     │ cls-001 │ 0.43        │ positive   │
-│ v1_basic   │ groq     │ cls-002 │ 0.24        │ negative   │
-│ v1_basic   │ groq     │ cls-003 │ 0.23        │ neutral    │
-│ v1_basic   │ groq     │ cls-004 │ 0.90        │ negative   │
-│ v1_basic   │ groq     │ cls-005 │ 0.24        │ positive   │
-│ v1_basic   │ groq     │ cls-006 │ 0.23        │ neutral    │
-│ v1_basic   │ groq     │ cls-007 │ 0.30        │ neutral    │
-│ v1_basic   │ groq     │ cls-008 │ 0.22        │ neutral    │
-│ v2_fewshot │ groq     │ cls-001 │ 0.25        │ positive   │
-│ v2_fewshot │ groq     │ cls-002 │ 0.24        │ negative   │
-│ v2_fewshot │ groq     │ cls-003 │ 0.24        │ neutral    │
-│ v2_fewshot │ groq     │ cls-004 │ 0.36        │ neutral    │
-│ v2_fewshot │ groq     │ cls-005 │ 0.22        │ positive   │
-│ v2_fewshot │ groq     │ cls-006 │ 0.25        │ neutral    │
-│ v2_fewshot │ groq     │ cls-007 │ 0.49        │ neutral    │
-│ v2_fewshot │ groq     │ cls-008 │ 0.29        │ neutral    │
+│ v1_basic   │ groq     │ cls-001 │ 0.67        │ positive   │
+│ v1_basic   │ groq     │ cls-002 │ 0.38        │ negative   │
+│ v1_basic   │ groq     │ cls-003 │ 0.38        │ neutral    │
+│ v1_basic   │ groq     │ cls-004 │ 0.42        │ negative   │
+│ v1_basic   │ groq     │ cls-005 │ 0.38        │ positive   │
+│ v1_basic   │ groq     │ cls-006 │ 0.56        │ neutral    │
+│ v1_basic   │ groq     │ cls-007 │ 0.40        │ neutral    │
+│ v1_basic   │ groq     │ cls-008 │ 0.47        │ neutral    │
+│ v2_fewshot │ groq     │ cls-001 │ 0.38        │ positive   │
+│ v2_fewshot │ groq     │ cls-002 │ 0.53        │ negative   │
+│ v2_fewshot │ groq     │ cls-003 │ 0.38        │ neutral    │
+│ v2_fewshot │ groq     │ cls-004 │ 0.42        │ neutral    │
+│ v2_fewshot │ groq     │ cls-005 │ 0.38        │ positive   │
+│ v2_fewshot │ groq     │ cls-006 │ 0.42        │ neutral    │
+│ v2_fewshot │ groq     │ cls-007 │ 0.43        │ neutral    │
+│ v2_fewshot │ groq     │ cls-008 │ 0.38        │ neutral    │
 └────────────┴──────────┴─────────┴─────────────┴────────────┘
 ```
 
@@ -207,29 +207,29 @@ Note `cls-007`/`cls-008` have `expected: null` in the dataset — no accuracy/F1
 ### 2. Full run — classification
 
 ```bash
-python run_eval.py --task classification --providers groq --judge groq:llama-3.3-70b-versatile
+uv run python run_eval.py --task classification --providers groq --judge groq:llama-3.3-70b-versatile
 ```
 
 ```
-                                     Leaderboard: classification
+                                     Leaderboard: classification                                     
 ┏━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━┳━━━━━━━━┳━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
 ┃ Variant    ┃ Provider ┃ Accuracy ┃ Precision ┃ Recall ┃ F1    ┃ Judge (label_quality) ┃ Composite ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━╇━━━━━━━━╇━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
-│ v1_basic   │ groq     │ 1.000    │ 1.000     │ 1.000  │ 1.000 │ 0.900                 │ 0.950     │
-│ v2_fewshot │ groq     │ 0.833    │ 0.889     │ 0.833  │ 0.822 │ 0.800                 │ 0.811     │
+│ v1_basic   │ groq     │ 1.000    │ 1.000     │ 1.000  │ 1.000 │ 0.800                 │ 0.900     │
+│ v2_fewshot │ groq     │ 0.833    │ 0.889     │ 0.833  │ 0.822 │ 0.900                 │ 0.861     │
 └────────────┴──────────┴──────────┴───────────┴────────┴───────┴───────────────────────┴───────────┘
 ```
 
-`v1_basic` wins here: perfect accuracy on the labeled items, and the judge also rated its labels on the two ambiguous (`expected: null`) items higher than `v2_fewshot`'s.
+`v1_basic` wins here: perfect accuracy on the labeled items, but the judge rated its labels on the two ambiguous (`expected: null`) items lower than `v2_fewshot`'s.
 
 ### 3. Full run — JSON extraction
 
 ```bash
-python run_eval.py --task json_extraction --providers groq --judge groq:llama-3.3-70b-versatile
+uv run python run_eval.py --task json_extraction --providers groq --judge groq:llama-3.3-70b-versatile
 ```
 
 ```
-                           Leaderboard: json_extraction
+                           Leaderboard: json_extraction                           
 ┏━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━━━━┳━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
 ┃ Variant   ┃ Provider ┃ Parse Rate ┃ Schema Rate ┃ Judge (semantic) ┃ Composite ┃
 ┡━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━━━━╇━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
@@ -243,27 +243,25 @@ Both variants tie perfectly on this small, unambiguous sample dataset — a good
 ### 4. Full run — summarization
 
 ```bash
-python run_eval.py --task summarization --providers groq --judge groq:llama-3.3-70b-versatile
+uv run python run_eval.py --task summarization --providers groq --judge groq:llama-3.3-70b-versatile
 ```
 
 ```
-                               Leaderboard: summarization
+                               Leaderboard: summarization                                
 ┏━━━━━━━━━━━━┳━━━━━━━━━━┳━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━┓
 ┃ Variant    ┃ Provider ┃ ROUGE-L ┃ BERTScore F1 ┃ Judge (faithful/concise) ┃ Composite ┃
 ┡━━━━━━━━━━━━╇━━━━━━━━━━╇━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━┩
-│ v2_concise │ groq     │ 0.591   │ 0.951        │ 1.000                    │ 0.885     │
-│ v1_basic   │ groq     │ 0.579   │ 0.950        │ 0.960                    │ 0.862     │
+│ v2_concise │ groq     │ 0.582   │ 0.950        │ 1.000                    │ 0.883     │
+│ v1_basic   │ groq     │ 0.579   │ 0.950        │ 1.000                    │ 0.882     │
 └────────────┴──────────┴─────────┴──────────────┴──────────────────────────┴───────────┘
 ```
-
-> First run only: `bert-score` downloads its underlying model (`roberta-large`, ~1.4 GB) from the Hugging Face Hub the first time it's used, which prints some one-off `transformers`/`huggingface_hub` loading logs before the table. Subsequent runs are cached and quiet.
 
 `v2_concise` edges out `v1_basic` — similar lexical/semantic overlap with the reference, but the judge scored it as more faithful and more concise, which is exactly the property ROUGE/BERTScore can't see on their own.
 
 ### 5. Graceful degradation — unrecognized provider name
 
 ```bash
-python run_eval.py --task classification --providers foo --dry-run
+uv run python run_eval.py --task classification --providers foo --dry-run
 ```
 
 ```
@@ -275,7 +273,7 @@ No providers available (missing API keys or unreachable). Check your .env file a
 
 ```bash
 # with ANTHROPIC_API_KEY absent from the environment/.env
-python run_eval.py --task classification --providers anthropic --dry-run
+uv run python run_eval.py --task classification --providers anthropic --dry-run
 ```
 
 ```
